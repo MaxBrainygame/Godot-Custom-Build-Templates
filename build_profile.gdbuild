@@ -198,7 +198,6 @@
 		"Node3DGizmo",
 		"Noise",
 		"NoiseTexture2D",
-		"OS",
 		"Occluder3D",
 		"OccluderPolygon2D",
 		"OggPacketSequence",
